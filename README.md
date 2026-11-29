@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="crm ops ai skills bespoke project visual">
+<img src="assets/linkedin/08-crm-quality-assurance.svg" width="720" alt="crm ops ai skills bespoke project visual — OPSFORGE LinkedIn showcase">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · CRM OPS AI SKILLS**
 
