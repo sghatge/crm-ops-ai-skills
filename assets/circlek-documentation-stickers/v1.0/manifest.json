@@ -1,0 +1,135 @@
+{
+  "pack_name": "Circle K Documentation Sticker Pack",
+  "version": "1.0.0",
+  "count": 20,
+  "palette": {
+    "red": "#D71920",
+    "yellow": "#F7C843",
+    "charcoal": "#202832",
+    "white": "#FFFFFF",
+    "warm_off_white": "#FFFDF7"
+  },
+  "format": "SVG",
+  "assets": [
+    {
+      "file": "svg/store-operations.svg",
+      "name": "Store Operations",
+      "code": "STORE",
+      "alt_text": "Circle K-inspired Store Operations sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/customer-experience.svg",
+      "name": "Customer Experience",
+      "code": "CX",
+      "alt_text": "Circle K-inspired Customer Experience sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/planning.svg",
+      "name": "Plan",
+      "code": "PLAN",
+      "alt_text": "Circle K-inspired Plan sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/audience.svg",
+      "name": "Audience",
+      "code": "AUD",
+      "alt_text": "Circle K-inspired Audience sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/automation.svg",
+      "name": "Automate",
+      "code": "AUTO",
+      "alt_text": "Circle K-inspired Automate sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/email-delivery.svg",
+      "name": "Email Delivery",
+      "code": "EMAIL",
+      "alt_text": "Circle K-inspired Email Delivery sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/push-notifications.svg",
+      "name": "Push Notifications",
+      "code": "PUSH",
+      "alt_text": "Circle K-inspired Push Notifications sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/quality-assurance.svg",
+      "name": "QA",
+      "code": "QA",
+      "alt_text": "Circle K-inspired QA sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/approval.svg",
+      "name": "Approve",
+      "code": "OK",
+      "alt_text": "Circle K-inspired Approve sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/deployment.svg",
+      "name": "Deploy",
+      "code": "GO",
+      "alt_text": "Circle K-inspired Deploy sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/deliverability.svg",
+      "name": "Deliverability",
+      "code": "SPF",
+      "alt_text": "Circle K-inspired Deliverability sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/security.svg",
+      "name": "Secure",
+      "code": "SEC",
+      "alt_text": "Circle K-inspired Secure sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/measurement.svg",
+      "name": "Measure",
+      "code": "KPI",
+      "alt_text": "Circle K-inspired Measure sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/optimization.svg",
+      "name": "Optimize",
+      "code": "OPT",
+      "alt_text": "Circle K-inspired Optimize sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/data-governance.svg",
+      "name": "Data Governance",
+      "code": "DATA",
+      "alt_text": "Circle K-inspired Data Governance sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/access-control.svg",
+      "name": "Access Control",
+      "code": "ACL",
+      "alt_text": "Circle K-inspired Access Control sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/troubleshooting.svg",
+      "name": "Troubleshoot",
+      "code": "FIX",
+      "alt_text": "Circle K-inspired Troubleshoot sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/documentation.svg",
+      "name": "Document",
+      "code": "DOC",
+      "alt_text": "Circle K-inspired Document sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/ai-skills.svg",
+      "name": "AI Skills",
+      "code": "AI",
+      "alt_text": "Circle K-inspired AI Skills sticker for enterprise documentation"
+    },
+    {
+      "file": "svg/continuous-improvement.svg",
+      "name": "Improve",
+      "code": "UP",
+      "alt_text": "Circle K-inspired Improve sticker for enterprise documentation"
+    }
+  ]
+}
